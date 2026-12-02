@@ -1,11 +1,11 @@
 Name:           imagej
 Version:        1.52r
-Release:        2
+Release:        3
 Summary:        Image Processing and Analysis in Java
 
 Group:          Sciences/Computer science
 License:        Public Domain
-URL:            https://rsbweb.nih.gov/ij/index.html
+URL:            https://imagej.net/ij/index.html
 Source0:        http://rsbweb.nih.gov/ij/download/src/ij152r-src.zip
 Source1:        %{name}.desktop
 Source2:        http://rsbweb.nih.gov/ij/macros/macros.zip
