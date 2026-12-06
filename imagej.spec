@@ -46,7 +46,7 @@ This package contains the API documentation for %{name}.
 %setup -q -c -n "%{name}-%{version}" 
 # patch build.xml
 dos2unix source/build.xml
-%patch0 -p1 -b  .patch0
+%patch 0 -p1 -b  .patch0
 # unzip macros.zip
 unzip -qq -u %{SOURCE2} 
 # erase binary and useless files 
@@ -55,8 +55,8 @@ rm macros/build.xml
 rm -rf __MACOSX
 #get and patch unix-script.txt
 cp %{SOURCE3} ./imagej.sh
-%patch1 -p1 -b .patch1
-%patch2 -p1
+%patch 1 -p1 -b .patch1
+%patch 2 -p1
 
 find -name '*.class' -exec rm -f '{}' \;
 find -name '*.jar' -exec rm -f '{}' \;
